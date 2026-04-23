@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bshticuxd2xh3"]
+
+[ext_resource type="Texture2D" uid="uid://beacn8qty736m" path="res://assets/Roads/Textures/T (5).jpg" id="1_e1dd0"]
+
+[resource]
+shading_mode = 2
+diffuse_mode = 1
+specular_mode = 2
+disable_specular_occlusion = true
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.22745098, 0.5411765, 0.2627451, 1)
+albedo_texture = ExtResource("1_e1dd0")
+metallic_specular = 0.0
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+uv1_triplanar = true
+texture_filter = 0
+distance_fade_mode = 2
+distance_fade_min_distance = 200.0
+distance_fade_max_distance = 150.0

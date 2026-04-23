@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b3ypeq2j067u6"]
+
+[ext_resource type="Script" uid="uid://rtcr2txr4m6v" path="res://vehicle.gd" id="1_vehicle"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2l4c0"]
+size = Vector3(2.5, 2, 5)
+
+[node name="Vehicle" type="Node3D" unique_id=1241939938]
+script = ExtResource("1_vehicle")
+
+[node name="Model" type="Node3D" parent="." unique_id=1664543813]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=841353220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=415305184]
+shape = SubResource("BoxShape3D_2l4c0")

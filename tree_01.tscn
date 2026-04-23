@@ -1,0 +1,59 @@
+[gd_scene format=4 uid="uid://cwf6ukhv4geud"]
+
+[ext_resource type="Texture2D" uid="uid://bksm3rkbmoq8v" path="res://assets/Roads/Models/Ar (4).png.001.png" id="2_24062"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_taktc"]
+resource_name = "Material.023"
+transparency = 4
+cull_mode = 2
+shading_mode = 2
+diffuse_mode = 1
+specular_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("2_24062")
+metallic_specular = 0.0
+roughness = 0.07647059
+texture_filter = 0
+distance_fade_mode = 2
+distance_fade_min_distance = 200.0
+distance_fade_max_distance = 150.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ggcva"]
+_surfaces = [{
+"aabb": AABB(-1.030861, -0.7068695, -1.946442, 1.9999996, 1.4741218, 2),
+"format": 34896613377,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAgABAAAAAgAAAAMAAAACAAMABAAFAAYABgAFAAQABgAEAAcABAAGAAcA"),
+"name": "Material.023",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("///jdv//AAAAAON2//8AAAAA43YAAAAA///jdgAAAABOiQAA//8AAE6J/////wAATon//wAAAABOiQAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_n5anl"]
+resource_name = "Plane.043"
+_surfaces = [{
+"aabb": AABB(-1.030861, -0.7068695, -1.946442, 1.9999996, 1.4741218, 2),
+"attribute_data": PackedByteArray("/////wAA//8AAAAA//8AAAAAAAAAAP//////////AAD/////AAD//wAAAAD//wAAAAAAAAAA//////////8AAA=="),
+"format": 34896613399,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8A"),
+"material": SubResource("StandardMaterial3D_taktc"),
+"name": "Material.023",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("///jdv///78AAON2////vwAA43YAAP+////jdgAA/78AAON2AAD/PwAA43b///8////jdv///z///+N2AAD/P06JAAD//1TVTon/////VNVOif//AABU1U6JAAAAAFTVTon//wAAqipOif////+qKk6JAAD//6oqTokAAAAAqir///9/////f////3////9/AAD/fwAA/38AAP9/AAD/f6mqVFWpqlRVqapUVamqVFVVVaqqVVWqqlVVqqpVVaqq")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_ggcva")
+
+[node name="Tree_01" type="Node3D" unique_id=208660580]
+
+[node name="Model" type="Node3D" parent="." unique_id=755320362]
+
+[node name="Tree" type="MeshInstance3D" parent="Model" unique_id=7747249]
+transform = Transform3D(3.685, 0, 0, 0, -2.1855695e-07, -5, 0, 5, -2.1855695e-07, 0, 0, 0)
+mesh = SubResource("ArrayMesh_n5anl")
